@@ -12,4 +12,4 @@
 
 ## GitHub 與 Render
 
-先推送至 GitHub，再在 Render 建立 Static Site 連接此 repo。附有 `render.yaml` Blueprint；無建置命令，發布目錄為專案根目錄。
+Render 的 Docker Web Service 可直接使用根目錄 `Dockerfile`。Nginx 設定範本在啟動時讀取 Render 提供的 `PORT`。若改用 Render Static Site，請在 Render 選擇 Static Site 服務類型，發布目錄設為 `.`，不需建置命令。
